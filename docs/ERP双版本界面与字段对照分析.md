@@ -246,7 +246,7 @@ NO、产品编码、客户、产品名称、规格、产品类型、数量、备
 
 ## 八、附件
 
-截图原始文件（工作区 `.tmp/` 目录）：
+截图原始文件（`docs/界面调研截图/` 目录，共 64 张）：
 - `erp_old.png` / `erp_old_crop.png`：迅越 V13 生产施工单
 - `erp_main.png` / `erp_top_l.png`：迅越 V13 主界面与菜单
 - `xiaolingyang_01.png` / `xly_max.png`：小羚羊 KPI 首页
